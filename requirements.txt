@@ -1,4 +1,15 @@
+<<<<<<< HEAD
 streamlit>=1.35.0
 crewai>=0.30.0
 langchain-openai>=0.1.7
 pydantic>=2.7.0
+=======
+streamlit
+markdown
+python-docx
+xhtml2pdf
+crewai
+fastapi
+pydantic
+uvicorn
+>>>>>>> 7c05ee26adfa9885b41888753f68c791b2fc59ef

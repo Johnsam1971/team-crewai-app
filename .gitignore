@@ -1,4 +1,12 @@
+<<<<<<< HEAD
 .streamlit/secrets.toml
 .env
 __pycache__/
 *.pyc
+=======
+.env
+.venv/
+__pycache__/
+.crewai/
+output/
+>>>>>>> 7c05ee26adfa9885b41888753f68c791b2fc59ef
